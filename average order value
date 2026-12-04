@@ -1,0 +1,7 @@
+"payment_method","delivered_orders_with_sales","delivered_order_without_sales","delivered_sales","average_order_value","median_order_value"
+"Wallet",160,0,7338403.56,45865.02,19586.53
+"Cash on Delivery",166,0,6978397.33,42038.54,13222.82
+"Debit Card",167,0,6343215.06,37983.32,16010.98
+"Net Banking",177,0,6628688.29,37450.22,13991.85
+"UPI",184,0,5687883.04,30912.41,12513.78
+"Credit Card",164,0,4900751.94,29882.63,14477.96

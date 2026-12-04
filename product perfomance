@@ -1,0 +1,501 @@
+"product_id","product_name","category","brand","delivered_orders","delivered_units","delivered_sales"
+"P0378","Smartphone          ","Electronics","Northstar                               ",5,19,1330068.79
+"P0456","Laptop              ","Electronics","Everday                                 ",5,18,1200427.12
+"P0253","Monitor             ","Electronics","Aster                                   ",4,16,1034701.97
+"P0208","Keyboard            ","Electronics","Skyline                                 ",6,20,1019664.12
+"P0149","Speaker             ","Electronics","BrightPath                              ",5,11,887048.50
+"P0185","Webcam              ","Electronics","PixelPro                                ",2,10,741764.16
+"P0312","Webcam              ","Electronics","Skyline                                 ",3,11,719287.20
+"P0423","Mouse               ","Electronics","Skyline                                 ",3,11,706559.94
+"P0388","Laptop              ","Electronics","Everday                                 ",2,10,645203.56
+"P0106","Mouse               ","Electronics","Pulse                                   ",3,14,582844.24
+"P0481","Speaker             ","Electronics","Aster                                   ",5,11,556866.05
+"P0238","Laptop              ","Electronics","Pulse                                   ",7,20,528252.37
+"P0450","Tablet              ","Electronics","UrbanLeaf                               ",3,8,515435.02
+"P0471","Speaker             ","Electronics","BrightPath                              ",2,8,502574.84
+"P0039","Webcam              ","Electronics","Northstar                               ",4,15,479789.07
+"P0124","Speaker             ","Electronics","BluePeak                                ",3,9,432884.52
+"P0150","Power Bank          ","Electronics","Northstar                               ",2,6,431310.59
+"P0041","Power Bank          ","Electronics","Skyline                                 ",3,10,426772.34
+"P0317","Power Bank          ","Electronics","HomeNest                                ",3,8,402240.32
+"P0062","Lamp                ","Home & Kitchen","PixelPro                                ",8,26,400474.85
+"P0101","Tablet              ","Electronics","Aster                                   ",3,10,395284.97
+"P0103","Headphones          ","Electronics","Pulse                                   ",2,6,383918.42
+"P0298","Laptop              ","Electronics","BrightPath                              ",4,11,374654.97
+"P0076","Speaker             ","Electronics","Aster                                   ",5,16,370118.26
+"P0292","Dumbbells           ","Sports","Everday                                 ",6,24,339954.85
+"P0300","Lamp                ","Home & Kitchen","BrightPath                              ",5,16,331826.93
+"P0269","Cookware Set        ","Home & Kitchen","PixelPro                                ",4,17,330731.48
+"P0273","Tablet              ","Electronics","PixelPro                                ",2,9,319016.82
+"P0241","Smartphone          ","Electronics","BrightPath                              ",2,6,301662.17
+"P0352","Speaker             ","Electronics","ZenWorks                                ",1,4,291638.68
+"P0030","Webcam              ","Electronics","PixelPro                                ",6,13,281943.76
+"P0406","Smartphone          ","Electronics","BrightPath                              ",1,5,278341.51
+"P0136","Bedsheet            ","Home & Kitchen","ZenWorks                                ",4,17,273794.73
+"P0346","Mouse               ","Electronics","Skyline                                 ",4,11,273325.18
+"P0328","Coffee Maker        ","Home & Kitchen","UrbanLeaf                               ",4,15,271043.45
+"P0497","Keyboard            ","Electronics","ZenWorks                                ",4,9,270202.86
+"P0043","Tablet              ","Electronics","BrightPath                              ",4,10,260957.11
+"P0296","Speaker             ","Electronics","UrbanLeaf                               ",3,7,244276.23
+"P0327","Water Bottle        ","Home & Kitchen","UrbanLeaf                               ",6,18,239607.16
+"P0156","Keyboard            ","Electronics","Skyline                                 ",2,9,238683.81
+"P0144","Lamp                ","Home & Kitchen","NovaTech                                ",4,14,233630.34
+"P0102","Keyboard            ","Electronics","BluePeak                                ",5,16,230348.78
+"P0123","Smartphone          ","Electronics","BluePeak                                ",3,8,226059.06
+"P0105","Smartphone          ","Electronics","Everday                                 ",3,9,218434.14
+"P0463","Speaker             ","Electronics","Everday                                 ",3,11,213334.29
+"P0231","Smartphone          ","Electronics","Aster                                   ",2,5,212685.26
+"P0434","Headphones          ","Electronics","BluePeak                                ",2,4,210950.25
+"P0118","Vacuum Cleaner      ","Home & Kitchen","Everday                                 ",3,11,208216.48
+"P0338","Monitor             ","Electronics","NovaTech                                ",2,5,199568.44
+"P0194","Power Bank          ","Electronics","HomeNest                                ",4,9,198635.39
+"P0428","Lamp                ","Home & Kitchen","PixelPro                                ",3,13,187630.81
+"P0492","Tablet              ","Electronics","Northstar                               ",2,5,181027.69
+"P0420","Keyboard            ","Electronics","ZenWorks                                ",2,5,171926.23
+"P0435","Headphones          ","Electronics","Aster                                   ",4,14,162435.24
+"P0419","Coffee Maker        ","Home & Kitchen","PixelPro                                ",4,19,160151.07
+"P0170","Vacuum Cleaner      ","Home & Kitchen","BrightPath                              ",4,9,160109.78
+"P0490","Keyboard            ","Electronics","ZenWorks                                ",2,2,158238.79
+"P0195","Vacuum Cleaner      ","Home & Kitchen","BluePeak                                ",4,8,157111.64
+"P0431","Bedsheet            ","Home & Kitchen","BluePeak                                ",6,23,156820.10
+"P0309","Bedsheet            ","Home & Kitchen","PixelPro                                ",3,9,155950.46
+"P0393","Monitor             ","Electronics","PixelPro                                ",1,5,155720.65
+"P0414","Badminton Racket    ","Sports","Everday                                 ",5,15,155275.00
+"P0221","Tablet              ","Electronics","Skyline                                 ",2,6,153759.66
+"P0168","Cookware Set        ","Home & Kitchen","NovaTech                                ",2,8,153513.64
+"P0470","Headphones          ","Electronics","Skyline                                 ",5,13,148113.68
+"P0415","Air Fryer           ","Home & Kitchen","UrbanLeaf                               ",2,8,146558.41
+"P0441","Running Shoes       ","Sports","BluePeak                                ",3,12,146494.85
+"P0358","Water Bottle        ","Home & Kitchen","Northstar                               ",3,7,146004.79
+"P0466","Sneakers            ","Fashion","Aster                                   ",4,14,144282.88
+"P0482","Sunglasses          ","Fashion","UrbanLeaf                               ",3,13,141337.56
+"P0308","Football            ","Sports","Everday                                 ",3,13,141333.96
+"P0180","Smartphone          ","Electronics","PixelPro                                ",1,4,140637.24
+"P0022","Cricket Bat         ","Sports","ZenWorks                                ",5,15,140180.77
+"P0155","Water Bottle        ","Home & Kitchen","Aster                                   ",3,8,139043.65
+"P0154","Vacuum Cleaner      ","Home & Kitchen","Everday                                 ",2,8,136476.44
+"P0473","Power Bank          ","Electronics","Northstar                               ",1,2,134811.83
+"P0459","Jeans               ","Fashion","NovaTech                                ",7,17,133284.93
+"P0054","Tablet              ","Electronics","Everday                                 ",4,4,131652.07
+"P0050","Smartphone          ","Electronics","PixelPro                                ",3,6,130741.81
+"P0353","Bedsheet            ","Home & Kitchen","UrbanLeaf                               ",3,10,128518.69
+"P0081","Vacuum Cleaner      ","Home & Kitchen","HomeNest                                ",3,7,126504.19
+"P0122","Keyboard            ","Electronics","Skyline                                 ",5,14,123683.51
+"P0256","Laptop              ","Electronics","Aster                                   ",1,3,122637.35
+"P0115","Mouse               ","Electronics","Everday                                 ",1,2,121727.78
+"P0383","Sunglasses          ","Fashion","Aster                                   ",3,12,120026.84
+"P0216","Vacuum Cleaner      ","Home & Kitchen","BluePeak                                ",2,6,120007.05
+"P0391","Sneakers            ","Fashion","Aster                                   ",3,12,119914.59
+"P0344","Air Fryer           ","Home & Kitchen","BluePeak                                ",2,5,119166.90
+"P0201","Headphones          ","Electronics","UrbanLeaf                               ",2,6,118244.63
+"P0429","Yoga Mat            ","Sports","ZenWorks                                ",4,13,118085.53
+"P0161","Watch               ","Fashion","Pulse                                   ",6,16,116277.36
+"P0056","Mouse               ","Electronics","BluePeak                                ",1,5,115496.64
+"P0374","Smartphone          ","Electronics","Pulse                                   ",2,3,109174.14
+"P0304","Smartphone          ","Electronics","NovaTech                                ",2,3,108492.76
+"P0449","Mixer Grinder       ","Home & Kitchen","Skyline                                 ",5,12,108164.74
+"P0235","Smartphone          ","Electronics","NovaTech                                ",1,4,105702.80
+"P0232","Bedsheet            ","Home & Kitchen","Northstar                               ",6,13,105690.32
+"P0305","Jeans               ","Fashion","PixelPro                                ",5,13,104796.84
+"P0128","Mixer Grinder       ","Home & Kitchen","HomeNest                                ",3,11,101265.13
+"P0337","Handbag             ","Fashion","BluePeak                                ",4,9,101108.41
+"P0171","Bedsheet            ","Home & Kitchen","BluePeak                                ",3,12,98014.99
+"P0331","Dumbbells           ","Sports","BluePeak                                ",4,8,96799.21
+"P0063","Sneakers            ","Fashion","NovaTech                                ",6,24,96222.71
+"P0329","Water Bottle        ","Home & Kitchen","Northstar                               ",6,18,95787.07
+"P0477","Jeans               ","Fashion","BluePeak                                ",3,9,94390.18
+"P0119","Sneakers            ","Fashion","Aster                                   ",6,14,93453.41
+"P0069","Cookware Set        ","Home & Kitchen","Everday                                 ",1,5,92164.88
+"P0286","Badminton Racket    ","Sports","PixelPro                                ",3,8,91824.78
+"P0164","Handbag             ","Fashion","Everday                                 ",3,9,90137.38
+"P0454","Air Fryer           ","Home & Kitchen","NovaTech                                ",6,17,90076.03
+"P0452","Mouse               ","Electronics","PixelPro                                ",1,2,88676.54
+"P0053","Bedsheet            ","Home & Kitchen","HomeNest                                ",2,7,87657.90
+"P0145","Football            ","Sports","Pulse                                   ",3,9,86327.25
+"P0422","Cricket Bat         ","Sports","Northstar                               ",4,13,85793.95
+"P0027","Lamp                ","Home & Kitchen","BrightPath                              ",2,7,84654.60
+"P0485","Cricket Bat         ","Sports","Northstar                               ",3,12,82834.46
+"P0151","Mixer Grinder       ","Home & Kitchen","Aster                                   ",3,9,82728.34
+"P0236","Handbag             ","Fashion","BrightPath                              ",5,14,80235.54
+"P0013","Speaker             ","Electronics","BrightPath                              ",3,5,79336.52
+"P0307","Cookware Set        ","Home & Kitchen","BrightPath                              ",2,6,78126.48
+"P0255","Dumbbells           ","Sports","Everday                                 ",2,7,77301.32
+"P0290","Badminton Racket    ","Sports","ZenWorks                                ",2,7,77177.63
+"P0224","T-Shirt             ","Fashion","PixelPro                                ",2,9,76994.48
+"P0205","Air Fryer           ","Home & Kitchen","Everday                                 ",2,4,76383.88
+"P0089","Jeans               ","Fashion","BluePeak                                ",6,16,76017.78
+"P0324","Handbag             ","Fashion","BluePeak                                ",4,17,75833.85
+"P0293","Jacket              ","Fashion","Everday                                 ",4,16,74796.00
+"P0491","T-Shirt             ","Fashion","BrightPath                              ",5,19,74678.10
+"P0181","Headphones          ","Electronics","Pulse                                   ",3,7,73918.10
+"P0143","Coffee Maker        ","Home & Kitchen","Northstar                               ",1,3,73849.62
+"P0323","Yoga Mat            ","Sports","BrightPath                              ",3,12,72971.07
+"P0295","Dumbbells           ","Sports","BrightPath                              ",2,7,72301.07
+"P0019","Water Bottle        ","Home & Kitchen","PixelPro                                ",1,4,72298.76
+"P0080","Sunglasses          ","Fashion","BluePeak                                ",3,9,70766.86
+"P0249","Watch               ","Fashion","Aster                                   ",2,10,70150.32
+"P0464","Cricket Bat         ","Sports","NovaTech                                ",3,11,69377.92
+"P0365","Cricket Bat         ","Sports","ZenWorks                                ",2,7,69271.59
+"P0026","Watch               ","Fashion","Northstar                               ",2,10,68340.22
+"P0077","Bedsheet            ","Home & Kitchen","PixelPro                                ",5,10,67459.17
+"P0247","Dumbbells           ","Sports","PixelPro                                ",3,8,67236.78
+"P0197","Jacket              ","Fashion","UrbanLeaf                               ",2,8,66327.07
+"P0356","Sunglasses          ","Fashion","UrbanLeaf                               ",2,7,65677.85
+"P0184","Lamp                ","Home & Kitchen","BrightPath                              ",3,9,65536.34
+"P0067","Cricket Bat         ","Sports","UrbanLeaf                               ",3,9,62617.57
+"P0061","Air Fryer           ","Home & Kitchen","BrightPath                              ",1,5,61630.27
+"P0196","Cricket Bat         ","Sports","BrightPath                              ",3,13,61368.09
+"P0254","Lamp                ","Home & Kitchen","BluePeak                                ",5,11,61144.46
+"P0433","Moisturizer         ","Beauty","Everday                                 ",4,16,60209.46
+"P0299","Sunglasses          ","Fashion","Everday                                 ",3,7,60084.19
+"P0438","Hair Dryer          ","Beauty","ZenWorks                                ",4,14,59502.78
+"P0188","Power Bank          ","Electronics","ZenWorks                                ",1,4,59443.58
+"P0486","Dumbbells           ","Sports","Everday                                 ",2,7,58531.30
+"P0467","Webcam              ","Electronics","PixelPro                                ",2,4,57380.01
+"P0060","Lamp                ","Home & Kitchen","Aster                                   ",2,5,56920.56
+"P0469","Sunscreen           ","Beauty","NovaTech                                ",5,18,56495.88
+"P0070","Backpack            ","Fashion","NovaTech                                ",4,10,55251.91
+"P0114","Vacuum Cleaner      ","Home & Kitchen","NovaTech                                ",3,8,54993.40
+"P0407","Watch               ","Fashion","HomeNest                                ",5,11,54471.39
+"P0126","Mixer Grinder       ","Home & Kitchen","Pulse                                   ",3,13,53963.18
+"P0455","Moisturizer         ","Beauty","Northstar                               ",4,14,53938.86
+"P0078","Badminton Racket    ","Sports","Aster                                   ",5,13,53839.43
+"P0129","Cricket Bat         ","Sports","Skyline                                 ",5,14,53836.65
+"P0336","Sneakers            ","Fashion","HomeNest                                ",3,9,51952.91
+"P0131","Running Shoes       ","Sports","PixelPro                                ",3,13,51536.65
+"P0091","Dumbbells           ","Sports","BluePeak                                ",5,17,51211.31
+"P0289","Mouse               ","Electronics","Skyline                                 ",1,2,50338.26
+"P0375","Badminton Racket    ","Sports","Aster                                   ",2,8,50207.56
+"P0021","Sneakers            ","Fashion","Everday                                 ",2,5,50140.30
+"P0096","Football            ","Sports","NovaTech                                ",2,4,49125.85
+"P0496","Shampoo             ","Beauty","UrbanLeaf                               ",5,15,49064.05
+"P0386","Headphones          ","Electronics","UrbanLeaf                               ",1,1,48102.81
+"P0035","Shampoo             ","Beauty","Northstar                               ",3,13,48079.72
+"P0500","Yoga Mat            ","Sports","ZenWorks                                ",4,4,47970.62
+"P0011","Mixer Grinder       ","Home & Kitchen","BluePeak                                ",2,9,47520.86
+"P0086","Vacuum Cleaner      ","Home & Kitchen","PixelPro                                ",1,3,46433.28
+"P0311","Perfume             ","Beauty","Pulse                                   ",3,12,46190.40
+"P0330","Bedsheet            ","Home & Kitchen","Pulse                                   ",1,3,45326.18
+"P0264","Watch               ","Fashion","Northstar                               ",6,12,44173.24
+"P0350","Webcam              ","Electronics","UrbanLeaf                               ",1,3,43588.93
+"P0457","Watch               ","Fashion","HomeNest                                ",1,4,43255.48
+"P0369","Vacuum Cleaner      ","Home & Kitchen","HomeNest                                ",4,9,42949.16
+"P0095","Football            ","Sports","UrbanLeaf                               ",2,5,41527.51
+"P0051","Dumbbells           ","Sports","ZenWorks                                ",2,9,40662.88
+"P0173","Hair Dryer          ","Beauty","BrightPath                              ",3,15,40386.20
+"P0306","Vacuum Cleaner      ","Home & Kitchen","ZenWorks                                ",2,5,39357.99
+"P0003","Tablet              ","Electronics","BluePeak                                ",1,5,38987.48
+"P0031","Football            ","Sports","Pulse                                   ",1,4,38911.30
+"P0443","Jeans               ","Fashion","ZenWorks                                ",2,5,37915.82
+"P0182","Vacuum Cleaner      ","Home & Kitchen","UrbanLeaf                               ",1,2,37408.47
+"P0148","Water Bottle        ","Home & Kitchen","PixelPro                                ",1,4,37030.65
+"P0258","Football            ","Sports","BrightPath                              ",1,4,36583.68
+"P0099","Power Bank          ","Electronics","Everday                                 ",1,5,36401.20
+"P0120","Air Fryer           ","Home & Kitchen","NovaTech                                ",2,5,36311.73
+"P0183","Moisturizer         ","Beauty","NovaTech                                ",5,12,36216.52
+"P0172","Lamp                ","Home & Kitchen","ZenWorks                                ",1,5,36160.80
+"P0394","Moisturizer         ","Beauty","NovaTech                                ",4,13,36070.60
+"P0303","Jeans               ","Fashion","Aster                                   ",1,3,35666.40
+"P0023","Watch               ","Fashion","BluePeak                                ",2,4,35559.38
+"P0410","Running Shoes       ","Sports","NovaTech                                ",3,7,35213.52
+"P0104","Jeans               ","Fashion","ZenWorks                                ",4,12,35004.37
+"P0111","Hair Dryer          ","Beauty","ZenWorks                                ",4,12,34844.90
+"P0002","Sunglasses          ","Fashion","PixelPro                                ",1,4,34752.86
+"P0458","Sneakers            ","Fashion","Northstar                               ",2,4,34535.43
+"P0052","Hair Dryer          ","Beauty","NovaTech                                ",3,14,34021.24
+"P0402","Monitor             ","Electronics","UrbanLeaf                               ",1,4,33732.13
+"P0279","Football            ","Sports","ZenWorks                                ",2,4,33561.80
+"P0219","Air Fryer           ","Home & Kitchen","ZenWorks                                ",5,22,32925.91
+"P0207","Yoga Mat            ","Sports","ZenWorks                                ",2,5,32660.21
+"P0092","Dumbbells           ","Sports","HomeNest                                ",3,14,31712.39
+"P0426","Face Wash           ","Beauty","Skyline                                 ",5,16,31573.49
+"P0226","Water Bottle        ","Home & Kitchen","ZenWorks                                ",2,4,31415.96
+"P0424","Running Shoes       ","Sports","ZenWorks                                ",1,3,31374.09
+"P0425","Bedsheet            ","Home & Kitchen","Aster                                   ",2,4,31282.52
+"P0417","Perfume             ","Beauty","BrightPath                              ",3,10,31163.36
+"P0283","Face Wash           ","Beauty","UrbanLeaf                               ",4,12,31161.88
+"P0166","Water Bottle        ","Home & Kitchen","BrightPath                              ",2,2,30592.32
+"P0083","Sunscreen           ","Beauty","BrightPath                              ",3,12,30126.88
+"P0203","Football            ","Sports","NovaTech                                ",1,3,29454.05
+"P0159","Badminton Racket    ","Sports","Skyline                                 ",1,3,29317.73
+"P0345","Keyboard            ","Electronics","Aster                                   ",2,6,29093.73
+"P0384","Sneakers            ","Fashion","BluePeak                                ",1,4,28880.06
+"P0400","Vacuum Cleaner      ","Home & Kitchen","ZenWorks                                ",1,5,28660.92
+"P0042","Moisturizer         ","Beauty","NovaTech                                ",2,7,28407.12
+"P0239","Study Guide         ","Books","ZenWorks                                ",8,18,28374.29
+"P0169","Jacket              ","Fashion","Aster                                   ",1,4,28251.14
+"P0178","Sunscreen           ","Beauty","Everday                                 ",2,8,27576.79
+"P0302","Hair Dryer          ","Beauty","Everday                                 ",2,7,27571.33
+"P0004","T-Shirt             ","Fashion","BluePeak                                ",1,3,27515.62
+"P0218","Jacket              ","Fashion","Northstar                               ",3,9,27050.00
+"P0372","Coffee Maker        ","Home & Kitchen","PixelPro                                ",1,2,26074.02
+"P0362","Watch               ","Fashion","BluePeak                                ",4,13,26043.35
+"P0487","Handbag             ","Fashion","Skyline                                 ",1,2,25795.86
+"P0494","Vacuum Cleaner      ","Home & Kitchen","Pulse                                   ",1,3,25541.04
+"P0094","Moisturizer         ","Beauty","Northstar                               ",2,6,25223.33
+"P0187","Perfume             ","Beauty","NovaTech                                ",4,16,24844.95
+"P0204","Face Wash           ","Beauty","Northstar                               ",2,9,24512.58
+"P0320","Perfume             ","Beauty","ZenWorks                                ",4,10,24450.55
+"P0363","Dumbbells           ","Sports","BrightPath                              ",2,4,24111.67
+"P0177","Sneakers            ","Fashion","HomeNest                                ",2,6,23671.50
+"P0445","Jacket              ","Fashion","BluePeak                                ",2,6,23649.52
+"P0343","Perfume             ","Beauty","Everday                                 ",2,5,22401.42
+"P0133","Vacuum Cleaner      ","Home & Kitchen","Pulse                                   ",1,1,22093.01
+"P0398","Face Wash           ","Beauty","NovaTech                                ",3,8,21803.65
+"P0033","Mouse               ","Electronics","Northstar                               ",2,5,21775.96
+"P0246","Dumbbells           ","Sports","BluePeak                                ",4,13,21478.54
+"P0044","Perfume             ","Beauty","UrbanLeaf                               ",4,7,21343.80
+"P0460","Jacket              ","Fashion","Aster                                   ",2,4,21335.79
+"P0055","Coffee Maker        ","Home & Kitchen","NovaTech                                ",1,4,21265.52
+"P0116","Hair Dryer          ","Beauty","ZenWorks                                ",4,7,21259.04
+"P0371","Perfume             ","Beauty","Everday                                 ",3,6,21138.21
+"P0079","Face Wash           ","Beauty","PixelPro                                ",2,7,21120.77
+"P0100","Shampoo             ","Beauty","Northstar                               ",4,10,20688.05
+"P0377","Cookbook            ","Books","BluePeak                                ",4,12,20323.08
+"P0499","Biography           ","Books","UrbanLeaf                               ",5,14,19946.17
+"P0351","Sunglasses          ","Fashion","ZenWorks                                ",2,6,19334.37
+"P0421","Running Shoes       ","Sports","Northstar                               ",2,3,19151.07
+"P0366","Face Wash           ","Beauty","HomeNest                                ",3,6,19072.23
+"P0222","Monitor             ","Electronics","BluePeak                                ",1,2,18877.01
+"P0479","Face Wash           ","Beauty","HomeNest                                ",1,5,18874.69
+"P0174","Handbag             ","Fashion","Northstar                               ",3,6,18756.94
+"P0121","Perfume             ","Beauty","BluePeak                                ",3,9,18565.36
+"P0066","Bedsheet            ","Home & Kitchen","Pulse                                   ",1,2,18286.60
+"P0251","Bedsheet            ","Home & Kitchen","Aster                                   ",1,1,18158.18
+"P0071","Jacket              ","Fashion","Skyline                                 ",1,2,17777.49
+"P0334","Hair Dryer          ","Beauty","HomeNest                                ",3,8,17717.38
+"P0461","Yoga Mat            ","Sports","Aster                                   ",1,5,17299.84
+"P0113","Bedsheet            ","Home & Kitchen","ZenWorks                                ",2,2,17188.15
+"P0325","Coffee Maker        ","Home & Kitchen","BluePeak                                ",1,2,16953.85
+"P0137","Fiction Book        ","Books","BrightPath                              ",2,10,16879.62
+"P0390","Cookware Set        ","Home & Kitchen","PixelPro                                ",2,5,16759.47
+"P0138","Hair Dryer          ","Beauty","Pulse                                   ",2,4,16733.37
+"P0448","Perfume             ","Beauty","Northstar                               ",2,6,16681.20
+"P0175","Hair Dryer          ","Beauty","Everday                                 ",1,5,16661.74
+"P0404","Fiction Book        ","Books","Skyline                                 ",5,23,16615.26
+"P0047","Perfume             ","Beauty","Everday                                 ",2,7,16446.05
+"P0088","Study Guide         ","Books","Northstar                               ",3,13,16335.72
+"P0049","Watch               ","Fashion","PixelPro                                ",2,9,15954.93
+"P0392","Monitor             ","Electronics","Aster                                   ",1,4,15947.36
+"P0335","Dumbbells           ","Sports","Everday                                 ",2,4,15739.96
+"P0233","Moisturizer         ","Beauty","Northstar                               ",1,4,15695.40
+"P0359","Badminton Racket    ","Sports","Pulse                                   ",3,9,15682.02
+"P0280","Badminton Racket    ","Sports","Pulse                                   ",2,4,15599.34
+"P0440","Fiction Book        ","Books","PixelPro                                ",6,12,15533.30
+"P0498","Biography           ","Books","BrightPath                              ",4,12,15445.86
+"P0468","Face Wash           ","Beauty","Skyline                                 ",4,10,15277.85
+"P0225","Handbag             ","Fashion","Everday                                 ",2,6,15226.43
+"P0268","Jeans               ","Fashion","BluePeak                                ",1,5,15143.97
+"P0034","Monitor             ","Electronics","Everday                                 ",1,5,15012.79
+"P0065","Badminton Racket    ","Sports","Skyline                                 ",3,3,14851.77
+"P0085","Study Guide         ","Books","PixelPro                                ",3,8,14784.15
+"P0192","Badminton Racket    ","Sports","PixelPro                                ",1,1,14590.66
+"P0381","Football            ","Sports","Skyline                                 ",3,4,14531.60
+"P0191","Cricket Bat         ","Sports","NovaTech                                ",1,3,14506.16
+"P0058","Handbag             ","Fashion","PixelPro                                ",2,3,14221.08
+"P0411","Badminton Racket    ","Sports","HomeNest                                ",1,5,13867.20
+"P0436","Mixer Grinder       ","Home & Kitchen","NovaTech                                ",2,5,13822.99
+"P0093","Handbag             ","Fashion","UrbanLeaf                               ",3,7,13473.72
+"P0488","Sunscreen           ","Beauty","Skyline                                 ",2,7,13411.21
+"P0357","Fiction Book        ","Books","Skyline                                 ",3,10,13393.32
+"P0314","Fiction Book        ","Books","Northstar                               ",3,10,13379.79
+"P0284","Water Bottle        ","Home & Kitchen","HomeNest                                ",6,23,13214.89
+"P0108","Hair Dryer          ","Beauty","Pulse                                   ",4,12,13188.29
+"P0278","Study Guide         ","Books","Everday                                 ",2,8,13110.73
+"P0200","Coffee Maker        ","Home & Kitchen","PixelPro                                ",1,2,12960.31
+"P0230","Backpack            ","Fashion","Northstar                               ",1,2,12830.19
+"P0478","Jeans               ","Fashion","ZenWorks                                ",2,8,12719.73
+"P0282","Sunscreen           ","Beauty","BluePeak                                ",4,10,12655.06
+"P0220","Shampoo             ","Beauty","NovaTech                                ",2,6,12350.80
+"P0260","Sunscreen           ","Beauty","HomeNest                                ",2,5,12322.53
+"P0017","Hair Dryer          ","Beauty","NovaTech                                ",1,4,12272.12
+"P0001","Handbag             ","Fashion","NovaTech                                ",2,4,12193.77
+"P0037","Cricket Bat         ","Sports","ZenWorks                                ",2,8,12173.14
+"P0285","Sunscreen           ","Beauty","NovaTech                                ",1,5,12072.00
+"P0495","Fiction Book        ","Books","HomeNest                                ",3,9,12043.61
+"P0355","T-Shirt             ","Fashion","Everday                                 ",1,3,12033.38
+"P0046","Dumbbells           ","Sports","Pulse                                   ",3,5,11964.18
+"P0442","Coffee Maker        ","Home & Kitchen","UrbanLeaf                               ",1,2,11746.17
+"P0261","Sunglasses          ","Fashion","BluePeak                                ",1,4,11577.54
+"P0322","Study Guide         ","Books","Pulse                                   ",3,7,11538.75
+"P0213","Water Bottle        ","Home & Kitchen","NovaTech                                ",1,1,11474.03
+"P0360","Cookware Set        ","Home & Kitchen","Skyline                                 ",1,5,11427.44
+"P0483","Football            ","Sports","NovaTech                                ",3,5,11197.47
+"P0453","Hair Dryer          ","Beauty","Northstar                               ",1,5,11188.76
+"P0064","Shampoo             ","Beauty","Aster                                   ",1,5,11159.24
+"P0012","Face Wash           ","Beauty","Skyline                                 ",1,3,11129.71
+"P0413","Cookware Set        ","Home & Kitchen","Pulse                                   ",3,10,10895.34
+"P0206","Biography           ","Books","BrightPath                              ",4,13,10763.79
+"P0287","Perfume             ","Beauty","BrightPath                              ",3,9,10735.68
+"P0288","Fiction Book        ","Books","NovaTech                                ",3,10,10701.79
+"P0243","Cricket Bat         ","Sports","Pulse                                   ",1,5,10492.49
+"P0476","Biography           ","Books","BrightPath                              ",3,6,10480.46
+"P0146","Running Shoes       ","Sports","HomeNest                                ",2,5,10321.30
+"P0342","Perfume             ","Beauty","Pulse                                   ",1,3,10163.36
+"P0098","Notebook            ","Books","BluePeak                                ",6,14,9969.70
+"P0409","Moisturizer         ","Beauty","UrbanLeaf                               ",1,5,9662.56
+"P0193","Business Book       ","Books","UrbanLeaf                               ",3,8,9624.70
+"P0475","Water Bottle        ","Home & Kitchen","Skyline                                 ",1,1,9616.01
+"P0267","Cookbook            ","Books","Pulse                                   ",3,8,9605.05
+"P0412","Cookbook            ","Books","Northstar                               ",3,6,9555.90
+"P0418","Cookbook            ","Books","HomeNest                                ",2,6,9211.70
+"P0073","T-Shirt             ","Fashion","Aster                                   ",1,2,9204.44
+"P0387","Perfume             ","Beauty","NovaTech                                ",3,10,9097.41
+"P0385","Cookbook            ","Books","PixelPro                                ",3,11,9088.40
+"P0259","Cookbook            ","Books","Pulse                                   ",4,16,9010.69
+"P0134","Watch               ","Fashion","NovaTech                                ",1,2,8908.65
+"P0368","Moisturizer         ","Beauty","Northstar                               ",2,9,8884.28
+"P0376","Shampoo             ","Beauty","Everday                                 ",3,14,8862.90
+"P0266","Dumbbells           ","Sports","BrightPath                              ",1,1,8763.28
+"P0211","Shampoo             ","Beauty","ZenWorks                                ",3,11,8755.51
+"P0107","Cookware Set        ","Home & Kitchen","PixelPro                                ",1,1,8702.81
+"P0186","Sunscreen           ","Beauty","Everday                                 ",3,13,8558.62
+"P0016","Running Shoes       ","Sports","Everday                                 ",2,9,8547.24
+"P0321","Shampoo             ","Beauty","BluePeak                                ",2,5,8520.34
+"P0316","Face Wash           ","Beauty","BluePeak                                ",2,5,8469.49
+"P0310","Cookware Set        ","Home & Kitchen","PixelPro                                ",1,3,8380.35
+"P0462","Sunscreen           ","Beauty","PixelPro                                ",2,7,8341.69
+"P0190","Badminton Racket    ","Sports","Aster                                   ",1,1,8209.02
+"P0165","Speaker             ","Electronics","BrightPath                              ",4,11,8160.93
+"P0465","Study Guide         ","Books","HomeNest                                ",5,16,7696.71
+"P0276","Moisturizer         ","Beauty","Northstar                               ",1,3,7557.51
+"P0117","Study Guide         ","Books","Pulse                                   ",1,5,7300.78
+"P0297","Jacket              ","Fashion","UrbanLeaf                               ",3,5,7244.49
+"P0020","Study Guide         ","Books","Pulse                                   ",2,5,7212.70
+"P0040","Dumbbells           ","Sports","Skyline                                 ",1,1,7203.43
+"P0215","Fiction Book        ","Books","Aster                                   ",3,9,7050.62
+"P0048","Moisturizer         ","Beauty","Aster                                   ",2,3,6903.93
+"P0347","Cricket Bat         ","Sports","HomeNest                                ",1,1,6734.62
+"P0341","Perfume             ","Beauty","Pulse                                   ",2,2,6731.44
+"P0373","Notebook            ","Books","Everday                                 ",5,7,6650.98
+"P0447","Face Wash           ","Beauty","Aster                                   ",2,4,6589.76
+"P0242","Yoga Mat            ","Sports","BluePeak                                ",2,9,6569.46
+"P0432","Cookbook            ","Books","ZenWorks                                ",2,5,6546.59
+"P0244","Mouse               ","Electronics","Pulse                                   ",3,6,6373.19
+"P0472","Business Book       ","Books","HomeNest                                ",3,9,6300.90
+"P0263","Sneakers            ","Fashion","Pulse                                   ",3,6,6067.61
+"P0349","Study Guide         ","Books","ZenWorks                                ",1,5,6036.49
+"P0005","Cookbook            ","Books","PixelPro                                ",4,11,5905.48
+"P0024","Business Book       ","Books","Skyline                                 ",4,14,5885.16
+"P0132","Backpack            ","Fashion","Aster                                   ",1,1,5843.52
+"P0437","Study Guide         ","Books","Aster                                   ",3,11,5802.98
+"P0018","Moisturizer         ","Beauty","ZenWorks                                ",3,6,5769.00
+"P0212","Badminton Racket    ","Sports","NovaTech                                ",1,4,5696.22
+"P0090","Headphones          ","Electronics","ZenWorks                                ",2,4,5690.57
+"P0405","Fiction Book        ","Books","Northstar                               ",2,4,5644.08
+"P0361","Mixer Grinder       ","Home & Kitchen","BluePeak                                ",1,1,5407.67
+"P0110","Notebook            ","Books","UrbanLeaf                               ",2,4,5262.90
+"P0087","Yoga Mat            ","Sports","ZenWorks                                ",1,1,5181.10
+"P0029","Shampoo             ","Beauty","Aster                                   ",1,2,5178.10
+"P0141","Jacket              ","Fashion","HomeNest                                ",1,1,5126.39
+"P0489","Mixer Grinder       ","Home & Kitchen","Pulse                                   ",1,2,5119.88
+"P0112","Water Bottle        ","Home & Kitchen","UrbanLeaf                               ",2,4,5002.27
+"P0275","Backpack            ","Fashion","Aster                                   ",3,11,4993.69
+"P0025","Watch               ","Fashion","Skyline                                 ",1,3,4808.10
+"P0397","Biography           ","Books","UrbanLeaf                               ",2,3,4728.18
+"P0248","Business Book       ","Books","HomeNest                                ",1,5,4722.00
+"P0084","Biography           ","Books","ZenWorks                                ",2,6,4635.25
+"P0408","Business Book       ","Books","PixelPro                                ",2,4,4458.32
+"P0332","Notebook            ","Books","HomeNest                                ",3,11,4419.18
+"P0340","Study Guide         ","Books","ZenWorks                                ",4,8,4316.91
+"P0007","Face Wash           ","Beauty","BluePeak                                ",1,1,4245.42
+"P0036","Business Book       ","Books","Skyline                                 ",3,12,4236.60
+"P0354","Hair Dryer          ","Beauty","Skyline                                 ",2,3,4183.81
+"P0389","Fiction Book        ","Books","Pulse                                   ",2,3,4071.79
+"P0227","Notebook            ","Books","HomeNest                                ",2,6,4007.52
+"P0082","Business Book       ","Books","Everday                                 ",5,12,4006.31
+"P0403","Biography           ","Books","HomeNest                                ",4,12,4000.72
+"P0202","Notebook            ","Books","Pulse                                   ",3,11,3982.84
+"P0395","Biography           ","Books","Aster                                   ",1,3,3890.25
+"P0270","Yoga Mat            ","Sports","Northstar                               ",1,2,3871.94
+"P0139","Cricket Bat         ","Sports","Northstar                               ",1,2,3762.77
+"P0057","Yoga Mat            ","Sports","BrightPath                              ",2,5,3503.82
+"P0097","Business Book       ","Books","ZenWorks                                ",3,11,3385.87
+"P0451","Study Guide         ","Books","BluePeak                                ",2,6,3307.13
+"P0008","Business Book       ","Books","ZenWorks                                ",1,3,3202.18
+"P0059","Running Shoes       ","Sports","Everday                                 ",1,1,2880.61
+"P0140","Notebook            ","Books","HomeNest                                ",1,3,2805.51
+"P0272","Cookbook            ","Books","Northstar                               ",4,8,2693.81
+"P0301","Fiction Book        ","Books","Everday                                 ",3,7,2672.04
+"P0234","Cookbook            ","Books","BrightPath                              ",1,5,2671.47
+"P0009","Hair Dryer          ","Beauty","BluePeak                                ",3,6,2439.72
+"P0074","Shampoo             ","Beauty","Northstar                               ",2,6,2396.08
+"P0028","Cookbook            ","Books","ZenWorks                                ",2,6,2127.06
+"P0228","Sunscreen           ","Beauty","PixelPro                                ",3,4,2106.46
+"P0162","Study Guide         ","Books","PixelPro                                ",4,12,2102.73
+"P0271","Biography           ","Books","Skyline                                 ",2,6,1953.37
+"P0367","Fiction Book        ","Books","Aster                                   ",1,3,1896.46
+"P0382","Business Book       ","Books","Everday                                 ",2,6,1787.56
+"P0430","Monitor             ","Electronics","BrightPath                              ",1,1,1701.07
+"P0010","Business Book       ","Books","PixelPro                                ",3,12,1687.39
+"P0277","Notebook            ","Books","UrbanLeaf                               ",2,6,1683.64
+"P0380","Shampoo             ","Beauty","UrbanLeaf                               ",1,2,1675.21
+"P0379","Biography           ","Books","PixelPro                                ",2,5,1659.69
+"P0152","Biography           ","Books","BluePeak                                ",3,8,1639.01
+"P0474","Hair Dryer          ","Beauty","Pulse                                   ",1,2,1536.16
+"P0493","Shampoo             ","Beauty","UrbanLeaf                               ",2,5,1526.63
+"P0401","Perfume             ","Beauty","NovaTech                                ",1,5,1511.66
+"P0446","Hair Dryer          ","Beauty","PixelPro                                ",2,9,1447.18
+"P0130","Sunscreen           ","Beauty","BrightPath                              ",4,11,1321.43
+"P0157","Face Wash           ","Beauty","Northstar                               ",2,4,1282.96
+"P0217","Biography           ","Books","ZenWorks                                ",1,5,1252.52
+"P0068","Biography           ","Books","UrbanLeaf                               ",1,1,1248.22
+"P0315","Vacuum Cleaner      ","Home & Kitchen","Aster                                   ",1,2,1236.59
+"P0427","Notebook            ","Books","UrbanLeaf                               ",1,4,1216.91
+"P0015","Moisturizer         ","Beauty","Pulse                                   ",2,5,1035.75
+"P0313","Study Guide         ","Books","Pulse                                   ",1,4,923.97
+"P0265","Hair Dryer          ","Beauty","Everday                                 ",2,6,903.67
+"P0125","Hair Dryer          ","Beauty","NovaTech                                ",1,1,823.46
+"P0250","Business Book       ","Books","UrbanLeaf                               ",4,9,815.48
+"P0339","Business Book       ","Books","Skyline                                 ",3,3,711.42
+"P0189","Fiction Book        ","Books","NovaTech                                ",2,5,543.53
+"P0167","Fiction Book        ","Books","BluePeak                                ",1,4,527.85
+"P0176","Business Book       ","Books","Northstar                               ",1,2,468.25
+"P0274","Business Book       ","Books","PixelPro                                ",2,5,405.12
+"P0245","Fiction Book        ","Books","Northstar                               ",1,1,342.61
+"P0333","Biography           ","Books","ZenWorks                                ",1,1,338.97
+"P0294","Sunscreen           ","Beauty","Northstar                               ",1,2,224.14
+"P0147","Business Book       ","Books","Aster                                   ",1,1,176.80
+"P0319","Fiction Book        ","Books","Aster                                   ",0,0,0
+"P0179","Mixer Grinder       ","Home & Kitchen","ZenWorks                                ",0,0,0
+"P0163","Watch               ","Fashion","Aster                                   ",0,0,0
+"P0416","Air Fryer           ","Home & Kitchen","BluePeak                                ",0,0,0
+"P0160","Business Book       ","Books","ZenWorks                                ",0,0,0
+"P0158","Business Book       ","Books","Northstar                               ",0,0,0
+"P0153","Yoga Mat            ","Sports","UrbanLeaf                               ",0,0,0
+"P0142","Football            ","Sports","Skyline                                 ",0,0,0
+"P0399","Lamp                ","Home & Kitchen","UrbanLeaf                               ",0,0,0
+"P0396","Hair Dryer          ","Beauty","Skyline                                 ",0,0,0
+"P0135","Running Shoes       ","Sports","Northstar                               ",0,0,0
+"P0198","Jacket              ","Fashion","Everday                                 ",0,0,0
+"P0199","Dumbbells           ","Sports","Northstar                               ",0,0,0
+"P0209","Sunscreen           ","Beauty","Everday                                 ",0,0,0
+"P0127","Business Book       ","Books","ZenWorks                                ",0,0,0
+"P0210","T-Shirt             ","Fashion","UrbanLeaf                               ",0,0,0
+"P0439","Notebook            ","Books","Northstar                               ",0,0,0
+"P0214","Cookware Set        ","Home & Kitchen","Northstar                               ",0,0,0
+"P0444","Cookware Set        ","Home & Kitchen","ZenWorks                                ",0,0,0
+"P0109","Jacket              ","Fashion","Everday                                 ",0,0,0
+"P0223","Running Shoes       ","Sports","Pulse                                   ",0,0,0
+"P0229","Fiction Book        ","Books","BluePeak                                ",0,0,0
+"P0370","Shampoo             ","Beauty","Skyline                                 ",0,0,0
+"P0237","Jeans               ","Fashion","HomeNest                                ",0,0,0
+"P0075","Mixer Grinder       ","Home & Kitchen","PixelPro                                ",0,0,0
+"P0240","Football            ","Sports","UrbanLeaf                               ",0,0,0
+"P0072","Cookbook            ","Books","BrightPath                              ",0,0,0
+"P0364","Shampoo             ","Beauty","Aster                                   ",0,0,0
+"P0252","Cookbook            ","Books","Everday                                 ",0,0,0
+"P0257","Tablet              ","Electronics","BrightPath                              ",0,0,0
+"P0045","Moisturizer         ","Beauty","NovaTech                                ",0,0,0
+"P0348","Study Guide         ","Books","Northstar                               ",0,0,0
+"P0038","Shampoo             ","Beauty","HomeNest                                ",0,0,0
+"P0262","Moisturizer         ","Beauty","Everday                                 ",0,0,0
+"P0032","Sneakers            ","Fashion","Aster                                   ",0,0,0
+"P0480","Mixer Grinder       ","Home & Kitchen","Pulse                                   ",0,0,0
+"P0484","Backpack            ","Fashion","Aster                                   ",0,0,0
+"P0281","Yoga Mat            ","Sports","BrightPath                              ",0,0,0
+"P0326","Yoga Mat            ","Sports","PixelPro                                ",0,0,0
+"P0291","Running Shoes       ","Sports","Northstar                               ",0,0,0
+"P0014","Business Book       ","Books","Pulse                                   ",0,0,0
+"P0318","Sunglasses          ","Fashion","Skyline                                 ",0,0,0
+"P0006","Running Shoes       ","Sports","Skyline                                 ",0,0,0
